@@ -356,7 +356,7 @@ li{
   right: var(--sidebar-horizontal-padding);
   font-size: 7.5pt;
   font-style: italic;
-  line-height: 1.1;
+  line-height: 1.5;
   text-align: right;
   color: #777;
 }
